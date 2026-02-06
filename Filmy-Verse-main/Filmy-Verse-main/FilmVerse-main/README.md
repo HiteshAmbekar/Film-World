@@ -116,5 +116,5 @@ This project is licensed under the MIT License.
 ---
 
 ## 👨‍💻 Author
-Name - [ShreeKumbhar](https://github.com/ShreeKumbhar)
+Name - [Hitesh Ambekar]([(https://github.com/HiteshAmbekar)])
 
